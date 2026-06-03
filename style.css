@@ -1,0 +1,223 @@
+/* 1. Use a more-intuitive box-sizing model */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+  margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 4. Increase line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+}
+
+/*
+  10. Create a root stacking context
+*/
+#root,
+#__next {
+  isolation: isolate;
+}
+
+body,
+html {
+  height: 100%;
+  margin: 0;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 220px 4fr;
+  grid-template-rows: 140px 1fr;
+  height: 100%;
+}
+
+.sidebar {
+  background-color: #4BB8FA;
+  color: white;
+  padding: 24px;
+  grid-area: 1 / 1 / span 2 / span 1;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.brand {
+  display: flex;
+  gap: 8px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.menu,
+.sub-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-basis: 24px;
+}
+
+.menu-item,
+.sub-menu-item {
+  display: flex;
+  font-size: 16px;
+  gap: 12px;
+  align-items: center;
+  padding-left: 8px;
+  font-weight: 600;
+}
+
+.sub-menu-item:hover,
+.menu-item:hover {
+  background-color: #4c9fc9;
+  cursor: pointer;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+}
+
+.top-bar {
+  margin: 0 20px;
+  display: flex;
+  flex-basis: 50px;
+  justify-content: space-between;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-input {
+  display: flex;
+  width: 400px;
+  height: 20px;
+  background-color: #AACDDC;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 15px;
+  font-size: 14px;
+}
+
+.user-controls {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.user-profile-mini {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-weight: 600;
+}
+
+.user-profile-mini>img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+
+.welcome-banner {
+  display: flex;
+  flex: auto;
+  justify-content: space-between;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+}
+
+.profile-info>img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+.greeting-text h1 {
+  font-size: larger;
+}
+
+.greeting-text p {
+  font-weight: 600;
+}
+
+.action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.action-button {
+  width: 90px;
+  height: 36px;
+  background-color: #4c9fc9;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 48px;
+}
+
+.content {
+  background-color: #AACDDC;
+}
